@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content="Bibek Nepal — Software Developer <meta name="viewport" AI/ML Enthusiast. Portfolio showcasing projects, skills and experience.">
-  <meta name="author" content="Bibek Nepal">
-  <meta property="og:title" content="Bibek Nepal — Portfolio">
-  <meta property="og:description" content="Bibek Nepal — Software Developer <meta name="viewport" AI/ML Enthusiast. Portfolio showcasing projects, skills and experience.">
-  <meta property="og:type" content="website">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bibek Nepal — Portfolio</title>
+  <meta name="description" content="Bibek Nepal — Django Developer & Python enthusiast. Portfolio showcasing web projects, skills and experience.">
+  <meta name="author" content="Bibek Nepal">
+  <meta property="og:title" content="Bibek Nepal — Django Developer">
+  <meta property="og:description" content="Django Developer building clean, scalable web applications with Python.">
+  <meta property="og:type" content="website">
+  <title>Bibek Nepal — Django Developer</title>
   <link rel="stylesheet" href="assets/css/style.css">
   <script>
     const t = localStorage.getItem('theme') || 'dark';
@@ -20,20 +20,31 @@
   <div class="page">
 
     <!-- Hero -->
-    <div style="background: var(--white); border-bottom: 1px solid var(--border); position: relative; z-index: 1;">
+    <div class="hero-wrap">
       <section class="hero">
         <div class="hero-left">
-          <div class="hero-tag">Available for work</div>
-          <h1>Software Developer<br><em>& AI/ML Enthusiast.</em></h1>
-          <p>Hi, I'm Bibek Nepal. I design graphics, edit videos and build web apps. I'm also learning AI/ML.</p>
-          <div class="hero-btns">
+          <div class="hero-tag reveal"><span class="dot"></span> Available for work</div>
+          <h1 class="reveal delay-1">Django Developer<br><em>&amp; Python Enthusiast.</em></h1>
+          <p class="reveal delay-2">Hi, I'm Bibek Nepal. I build scalable web applications with Django and Python. Currently exploring AI/ML and expanding into .NET.</p>
+          <div class="hero-btns reveal delay-3">
             <a href="projects.html" class="btn btn-primary">See My Work</a>
-            <a href="https://wa.me/9779847370247" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Whatsapp 💬</a>
+            <a href="https://wa.me/9779847370247" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">WhatsApp 💬</a>
             <a href="resume.html" class="btn btn-ghost">Resume 📝</a>
           </div>
+          <div class="hero-stack reveal delay-4">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">Django</span>
+            <span class="stack-tag">REST APIs</span>
+            <span class="stack-tag">SQLite</span>
+            <span class="stack-tag">PostgreSQL</span>
+          </div>
         </div>
-        <div class="hero-right">
-          <img src="assets/images/home-img.JPG" alt="Bibek Nepal">
+        <div class="hero-right reveal-right delay-2">
+          <div class="hero-float-1">🐍 Django Dev</div>
+          <div class="hero-img-wrap">
+            <img src="assets/images/home-img.JPG" alt="Bibek Nepal">
+          </div>
+          <div class="hero-float-2">🎓 BCA Student</div>
           <p class="hero-photo-name">Bibek Nepal</p>
         </div>
       </section>
@@ -41,62 +52,55 @@
 
     <!-- Overview -->
     <div class="section">
-      <p class="section-label">What I Do</p>
-      <h2 class="section-title">Everything you need to know</h2>
-      <p class="section-sub">A quick overview of my skills, work and experience.</p>
+      <p class="section-label reveal">What I Do</p>
+      <h2 class="section-title reveal delay-1">Everything you need to know</h2>
+      <p class="section-sub reveal delay-2">A quick overview of my skills, work and experience.</p>
 
       <div class="cards-grid">
-
-        <div class="card">
-          <div class="card-icon">⚡</div>
-          <h3>Skills</h3>
-          <p>Python, Machine Learning, .Net, Web Development, Java, Graphic Design, Video Editing, Networking Basics and Cloud Basics. Always expanding the toolkit.</p>
+        <div class="card reveal delay-1">
+          <div class="card-icon">🐍</div>
+          <h3>Django &amp; Python</h3>
+          <p>My primary stack. I build full-stack web apps using Django, Django REST Framework, and Python — from MVT architecture to REST APIs.</p>
           <a href="skills.html" class="btn btn-ghost">View Skills →</a>
         </div>
-
-        <div class="card">
+        <div class="card reveal delay-2">
           <div class="card-icon">🚀</div>
           <h3>Projects</h3>
-          <p>Built applications like Trek Booking System, Ecommerce Platform and various API-based projects from scratch.<br>Currently working on some AI/ML projects.</p>
+          <p>Built a Django-based Trek Booking System with content-based filtering, and an Ecommerce platform. More in progress.</p>
           <a href="projects.html" class="btn btn-ghost">View Projects →</a>
         </div>
-
-        <div class="card">
+        <div class="card reveal delay-3">
           <div class="card-icon">💼</div>
           <h3>Experience</h3>
-          <p>Worked as a Graphic Designer and Social Media Manager for a year.<br>Looking for new opportunities in software development.</p>
+          <p>Worked as a Graphic Designer and Social Media Manager. Now focused on backend and full-stack development.</p>
           <a href="experience.html" class="btn btn-ghost">View Experience →</a>
         </div>
-
-        <div class="card">
-          <div class="card-icon">🧑💻</div>
+        <div class="card reveal delay-4">
+          <div class="card-icon">🧑‍💻</div>
           <h3>About Me</h3>
-          <p>Learning developer with a interest for building things that matter. Always learning, always growing.</p>
+          <p>BCA student at St. Lawrence College, passionate about building practical software and learning new technologies.</p>
           <a href="about.html" class="btn btn-ghost">Learn More →</a>
         </div>
-
-        <div class="card">
+        <div class="card reveal delay-5">
           <div class="card-icon">📬</div>
           <h3>Contact</h3>
-          <p>Have a project in mind or just want to say hi?<br>Feel free to reach out anytime.</p>
+          <p>Have a project in mind or a Django internship opportunity? Feel free to reach out anytime.</p>
           <a href="contact.html" class="btn btn-ghost">Get in Touch →</a>
         </div>
-
-        <div class="card open-to-work-card">
+        <div class="card open-to-work-card reveal delay-6">
           <div class="card-icon" style="background: rgba(0,200,150,0.12);">✨</div>
           <h3>Open to Work</h3>
-          <p>Looking for exciting opportunities in software development and design/editing. 😯</p>
+          <p>Seeking Django / Python internship or junior developer opportunities. Let's build something great.</p>
           <a href="contact.html" class="btn btn-accent">Hire Me →</a>
         </div>
-
       </div>
     </div>
 
     <!-- CTA Strip -->
     <div class="strip">
-      <h2>Let's build something <span>great</span> together.</h2>
-      <p>I'm always open to new projects, collaborations and opportunities.</p>
-      <a href="contact.html" class="btn btn-accent">Get in Touch</a>
+      <h2 class="reveal">Let's build something <span>great</span> together.</h2>
+      <p class="reveal delay-1">I'm always open to new Django projects, collaborations and opportunities.</p>
+      <a href="contact.html" class="btn btn-accent reveal delay-2">Get in Touch</a>
     </div>
 
   </div>

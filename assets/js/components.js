@@ -1,5 +1,4 @@
 (() => {
-  // ── Determine active page ──────────────────────────────────────────────────
   const page = window.location.pathname.split('/').pop() || 'index.html';
 
   const navLinks = [
@@ -8,6 +7,7 @@
     { href: 'projects.html',   label: 'Projects' },
     { href: 'experience.html', label: 'Experience' },
     { href: 'about.html',      label: 'About' },
+    { href: 'resume.html',     label: 'Resume' },
     { href: 'contact.html',    label: 'Contact' },
   ];
 
@@ -31,6 +31,11 @@
     </div>
   `;
   document.body.prepend(navbar);
+
+  // ── Navbar scroll shadow ───────────────────────────────────────────────────
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
 
   // ── Mobile nav drawer ──────────────────────────────────────────────────────
   const mobileNav = document.createElement('div');
@@ -58,7 +63,7 @@
     <div class="footer-inner">
       <div class="footer-brand">
         <span class="footer-logo">Bibek<span>.</span></span>
-        <p>Building things that matter, one line at a time.</p>
+        <p>Django Developer · Building scalable web apps with Python.</p>
         <div class="footer-social">
           <a href="https://linkedin.com/in/bibeknepal55" target="_blank" rel="noopener noreferrer" title="LinkedIn">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.985V9h3.102v1.561h.046c.432-.818 1.487-1.681 3.061-1.681 3.274 0 3.878 2.155 3.878 4.958v6.614zM5.337 7.433a1.8 1.8 0 1 1 0-3.601 1.8 1.8 0 0 1 0 3.601zm1.554 13.019H3.783V9h3.108v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
@@ -81,6 +86,7 @@
         <a href="projects.html">Projects</a>
         <a href="experience.html">Experience</a>
         <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
         <a href="contact.html">Contact</a>
       </div>
       <div class="footer-links">
@@ -93,7 +99,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 <span>Bibek Nepal</span></p>
+      <p>© 2026 <span>Bibek Nepal</span> · Django Developer</p>
     </div>
   `;
   document.body.appendChild(footer);
@@ -114,7 +120,19 @@
     });
   }
 
-  // ── Fix reverse tabnabbing on all external links ───────────────────────────
+  // ── Scroll Reveal ──────────────────────────────────────────────────────────
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
+
+  // ── Fix reverse tabnabbing ─────────────────────────────────────────────────
   document.querySelectorAll('a[target="_blank"]').forEach(a => {
     a.setAttribute('rel', 'noopener noreferrer');
   });
